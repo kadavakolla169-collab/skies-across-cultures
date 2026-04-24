@@ -1,0 +1,41 @@
+culture_name,region,subregion,period,phylogeny,tradition_type,num_constellations,num_stars,num_edges
+Dien,Europe,Western Europe,1831,Mesopotamia,East Asian Literate,102,759,1147
+IAU,World,Unknown,1930-,Mesopotamia,Western Literate,86,740,749
+Ruelle,Europe,Western Europe,1786,Mesopotamia,Western Literate,74,593,707
+Romania,Europe,Eastern Europe,1907,Mesopotamia,Western Literate,37,329,328
+Bororo,Americas,South America,1983 fieldwork and earlier sources,South America,Oral Tradition,16,79,73
+Huave,Americas,Central America,field work Nov 1979-Feb 1980,North America,Oral Tradition,15,90,78
+Bugis,Asia,South-Eastern Asia,"1987, 1999, 2021",Austronesia,Oral Tradition,12,47,50
+Mocovi,Americas,South America,"1999-2009 fieldwork, plus early 20th-century (1921) fieldwork by R. Lehmann-Nitsche, which continue to be the main source on the astronomy of indigenous people of the Guaycurú linguistic group",South America,Oral Tradition,12,48,42
+Pawnee,Americas,Northern America,"20th century research, based on an undated sky chart",North America,Oral Tradition,12,68,61
+Tewa,Americas,Northern America,"documentation from older ethnographic sources dated 1916-1968, in Tewa-speaking villages",North America,Oral Tradition,12,52,49
+Anuta,Oceania,Melanesia,1972–1973 and 1983–1984,Polynesia,Oral Tradition,11,55,49
+Gond,Asia,S Asia,2011-2012,Austroasia,Western Literate,11,67,73
+Toba,Americas,South America,"1921, 1924 fieldwork",South America,Oral Tradition,11,13,11
+Kalina,Americas,South America,1980,South America,Oral Tradition,9,92,89
+Thai,Asia,South-eastern Asia,2012,Mainland SE Asia,East Asian Literate,9,45,44
+Tzotzil,Americas,Central America,20th century,North America,Oral Tradition,9,53,45
+Zuni,Americas,Northern America,1900s,North America,Oral Tradition,9,47,43
+Kiche,Americas,Central America,20th century,North America,Oral Tradition,8,42,36
+Kolam,Asia,S Asia,2013,Austroasia,Oral Tradition,7,41,48
+Korku,Asia,S Asia,2016,Austroasia,Oral Tradition,7,34,32
+Ava Guarani,Americas,South America,1921 fieldwork,South America,Oral Tradition,6,38,37
+Madura,Asia,South-eastern Asia,2015-1016,Austronesia,Oral Tradition,6,23,19
+Mandar,Asia,South-Eastern Asia,2021,Austronesia,Oral Tradition,6,51,46
+Maricopa,Americas,Northern America,1929-1930,North America,Oral Tradition,6,31,29
+Pardhi,Asia,S Asia,shortly before 2019,Austroasia,Oral Tradition,6,32,31
+Wichi,Americas,South America,20th century,South America,Oral Tradition,5,22,20
+Blackfoot,Americas,Northern America,"1908, 1910, 1997",North America,Oral Tradition,4,35,31
+Iroquois,Americas,Northern America,1895-1922,North America,Oral Tradition,4,14,19
+Mikmaq,Americas,Northern America,late 1800s,North America,Oral Tradition,4,26,23
+Nicobars,Asia,S Asia,2018,Austroasia,Oral Tradition,4,14,10
+Java,Asia,South-eastern Asia,"1885, 2015",Austronesia,East Asian Literate,3,14,12
+Malay,Asia,South-eastern Asia,2015-2018,Austronesia,Oral Tradition,3,18,16
+Yellowknives,Americas,Northern America,2010-2021,North America,Oral Tradition,3,39,48
+Ahtna,Americas,Northern America,2010-2021,North America,Oral Tradition,2,61,63
+Gwichin,Americas,Northern America,2010-2021,North America,Oral Tradition,2,42,45
+Koyukon,Americas,Northern America,1976-1977 and 2010-2021,North America,Oral Tradition,2,23,31
+Banjara,Asia,S Asia,2013,Austroasia,Oral Tradition,1,7,6
+Lower Tanana,Americas,Northern America,2010-2021,North America,Oral Tradition,1,67,70
+Sahtuotine,Americas,Northern America,2010-2021,North America,Oral Tradition,1,42,45
+Tutchone,Americas,Northern America,1949-1951,North America,Oral Tradition,1,8,8
